@@ -1,0 +1,27 @@
+{
+  "appId": "ru.fitmind.app",
+  "appName": "FitMind",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true,
+    "allowNavigation": ["78.153.149.204"]
+  },
+  "plugins": {
+    "FitMindUpdates": {
+      "manifestUrl": "https://fitmind.78-153-149-204.sslip.io/updates/android.json"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "launchFadeOutDuration": 400,
+      "backgroundColor": "#0a0a12",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true,
+      "useDialog": false
+    }
+  }
+}
